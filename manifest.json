@@ -9,6 +9,7 @@
   ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/mateusrdp/oxiguitar-wasapi",
+  "manual": "https://mateusrdp.github.io/oxiguitar-wasapi/",
   "conditions": {
     "os": [
       "windows"
